@@ -1,0 +1,2 @@
+rootProject.name = "KPlayer"
+include ':app'
