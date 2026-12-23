@@ -9,8 +9,8 @@ jobs:
         with:
           java-version: '17'
           distribution: 'temurin'
-      - uses: android-actions/setup-android@v3
       - run: |
+          echo "sdk.dir=$ANDROID_HOME" > local.properties
           cat << 'EOF' > build.gradle
           buildscript {
             repositories { google(); mavenCentral() }
